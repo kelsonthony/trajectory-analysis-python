@@ -1,0 +1,7 @@
+Se quiser, posso agora expandir para incluir:
+
+Análise de silhouette para número ótimo de clusters
+
+Exportação dos centroides
+
+Pipeline com múltiplos arquivos
