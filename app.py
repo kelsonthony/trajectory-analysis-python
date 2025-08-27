@@ -27,7 +27,7 @@ import dash_bootstrap_components as dbc
 
 # ========== Carregamento de dados ==========
 # Caminho para o CSV. Ajuste conforme sua estrutura de pastas.
-file_path = "data/input/Trajetoria_neonatos_cluster_20250726_1812.csv"
+file_path = "data/input/Trajetoria_neonatos_cluster_k4_20250821_2204.csv"
 df = pd.read_csv(file_path)
 
 # Renomear coluna se necessário
